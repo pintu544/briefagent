@@ -10,7 +10,7 @@ Homingo Track Agents, statement **A3** — "a personal staff for everyone": an a
 A busy founder/professional who needs a trustworthy one-page brief before a decision, and cannot verify a chatbot's uncited answer. Not "everyone".
 
 **Q4. LLM?**
-FastRouter (existing key in Doppler muse/dev, already used across Pintu's projects). One capable model for planning + drafting; the model name lives in env config, never hard-coded in prose. No new keys, no spend beyond existing credits.
+FastRouter (existing key in Doppler muse/dev, already used across the maintainer's projects). One capable model for planning + drafting; the model name lives in env config, never hard-coded in prose. No new keys, no spend beyond existing credits.
 
 **Q5. Search and reading?**
 Exa (EXA_API_KEY in Doppler, verified live 21 Nov 2026) — search + page contents. Every source the agent reads is recorded with its URL; nothing enters the brief without a source behind it.

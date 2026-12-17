@@ -18,5 +18,5 @@
 
 ## After the build day (NOT part of the cap)
 - Demo video (Playwright recording of the real app + voiceover): end-to-end brief, one conflict surfaced, both approval gates.
-- Pre-submission review with Pintu, then file in the 4–6 Dec window (deadline 6 Dec 23:59 IST).
+- Pre-submission review with the maintainer, then file in the 4–6 Dec window (deadline 6 Dec 23:59 IST).
 - Kill-switch: if the Build with Gemini shortlist lands, Homingo stops wherever it is — no further time spent.
